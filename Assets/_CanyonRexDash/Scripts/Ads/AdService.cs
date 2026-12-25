@@ -68,11 +68,16 @@ namespace CanyonRexDash
 
         void Start()
         {
-            MobileAds.RaiseAdEventsOnUnityMainThread = true;
             if (ConsentInformation.CanRequestAds()) Begin(); // agreed on an earlier launch
             ConsentInformation.Update(new ConsentRequestParameters(), error => OnMain(() =>
             {
-                if (error != null) { Debug.LogWarning("[Ads] Consent update: " + error.Message); TryBegin(); return; }
+                if (error != null)
+                {
+                    // No network, or no consent message set up for this app in AdMob (Privacy & messaging).
+                    Debug.LogWarning("[Ads] Consent update: " + error.Message);
+                    if (ConsentInformation.CanRequestAds() || !MayNeedConsent()) Begin();
+                    return;
+                }
                 ConsentForm.LoadAndShowConsentFormIfRequired(shown => OnMain(() =>
                 {
                     if (shown != null) Debug.LogWarning("[Ads] Consent form: " + shown.Message);
@@ -81,7 +86,24 @@ namespace CanyonRexDash
             }));
         }
 
-        static void OnMain(Action a) => GoogleMobileAds.Common.MobileAdsEventExecutor.ExecuteInUpdate(a);
+        /// <summary>Google calls back on its own threads; Unity objects may only be touched from Update. (Google's own
+        /// MobileAdsEventExecutor does not run before MobileAds is set up, which is too late for the consent step.)</summary>
+        readonly System.Collections.Concurrent.ConcurrentQueue<Action> _main = new System.Collections.Concurrent.ConcurrentQueue<Action>();
+        static void OnMain(Action a) { if (_i) _i._main.Enqueue(a); }
+
+        /// <summary>Phone set to a European time zone (EU, EEA, UK, Switzerland), or unknown: never show ads there without an answer.</summary>
+        static bool MayNeedConsent()
+        {
+            string zone = "";
+            try
+            {
+                using (var type = new AndroidJavaClass("java.util.TimeZone"))
+                using (var local = type.CallStatic<AndroidJavaObject>("getDefault")) zone = local.Call<string>("getID") ?? "";
+            }
+            catch (Exception e) { Debug.LogWarning("[Ads] Time zone: " + e.Message); }
+            return zone.IndexOf('/') < 0 || zone.StartsWith("Europe/") || zone.StartsWith("Atlantic/") || zone.StartsWith("Arctic/") || zone.StartsWith("Etc/")
+                || zone == "Asia/Nicosia" || zone == "Asia/Famagusta" || zone == "Africa/Ceuta";
+        }
 
         void TryBegin() { if (ConsentInformation.CanRequestAds()) Begin(); }
 
@@ -99,6 +121,7 @@ namespace CanyonRexDash
 
         void Update()
         {
+            while (_main.TryDequeue(out var next)) next();
             if (!_started || Covering) return;
             if (_interstitial != null && _run.Old) { _interstitial.Destroy(); _interstitial = null; }
             if (_rewarded != null && _video.Old) { _rewarded.Destroy(); _rewarded = null; }
@@ -110,12 +133,13 @@ namespace CanyonRexDash
         {
             if (_banner != null) return;
             _banner = new BannerView(BannerId, AdSize.Banner, AdPosition.Bottom);
-            _banner.OnBannerAdLoaded += () =>
+            _banner.OnBannerAdLoaded += () => OnMain(() =>
             {
+                Debug.Log("[Ads] Banner loaded");
                 if (!_bannerShown) _banner.Hide(); // until the picture has made room for it
                 float scale = MobileAds.Utils.GetDeviceScale();
                 BannerPixels = Mathf.CeilToInt((BannerDp + GapDp) * (scale > 0f ? scale : Screen.dpi / 160f));
-            };
+            });
             _banner.OnBannerAdLoadFailed += e => Debug.Log("[Ads] Banner: " + e.GetMessage()); // refreshed by RetryBanner
             _banner.LoadAd(new AdRequest());
             InvokeRepeating(nameof(RetryBanner), 30f, 30f);
@@ -135,9 +159,10 @@ namespace CanyonRexDash
             {
                 if (error != null || ad == null) { _run.Failed(); Debug.Log("[Ads] Full screen: " + error?.GetMessage()); return; }
                 _run.Loaded();
+                Debug.Log("[Ads] Full-screen ad loaded");
                 _interstitial = ad;
-                ad.OnAdFullScreenContentClosed += () => Closed(ad);
-                ad.OnAdFullScreenContentFailed += _ => Closed(ad);
+                ad.OnAdFullScreenContentClosed += () => OnMain(() => Closed(ad));
+                ad.OnAdFullScreenContentFailed += _ => OnMain(() => Closed(ad));
             }));
         }
 
@@ -149,9 +174,10 @@ namespace CanyonRexDash
             {
                 if (error != null || ad == null) { _video.Failed(); Debug.Log("[Ads] Reward video: " + error?.GetMessage()); return; }
                 _video.Loaded();
+                Debug.Log("[Ads] Reward video loaded");
                 _rewarded = ad;
-                ad.OnAdFullScreenContentClosed += () => Closed(ad);
-                ad.OnAdFullScreenContentFailed += _ => Closed(ad);
+                ad.OnAdFullScreenContentClosed += () => OnMain(() => Closed(ad));
+                ad.OnAdFullScreenContentFailed += _ => OnMain(() => Closed(ad));
             }));
         }
 
