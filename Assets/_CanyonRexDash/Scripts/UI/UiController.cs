@@ -1299,7 +1299,7 @@ namespace CanyonRexDash.UI
                 "<b>SHERU BHAI ROYAL RUN</b>  v" + Application.version + "\n" +
                 "Original game, art, music and sound effects made for this project.\n" +
                 "Font: Yatra One by The Yatra Project Authors (SIL OFL 1.1).\n" +
-                "Scores are stored on this device only. Ads by Google AdMob.",
+                "Ads by Google AdMob. Game statistics by Google Analytics.",
                 23f, CreamDim, TextAlignmentOptions.Center, skin.font.material);
             credits.textWrappingMode = TextWrappingModes.Normal;
             Place(credits.rectTransform, new Vector2(0.5f, 0f), new Vector2(0.5f, 0f), new Vector2(0f, 40f), new Vector2(760f, 130f));
