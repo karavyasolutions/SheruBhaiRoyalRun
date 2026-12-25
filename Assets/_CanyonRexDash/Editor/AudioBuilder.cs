@@ -275,7 +275,7 @@ namespace CanyonRexDash.EditorTools
             var settings = imp.defaultSampleSettings;
             settings.loadType = music ? AudioClipLoadType.CompressedInMemory : AudioClipLoadType.DecompressOnLoad;
             settings.compressionFormat = AudioCompressionFormat.Vorbis;
-            settings.quality = music ? 0.5f : 0.7f;
+            settings.quality = music ? 0.35f : 0.7f;
             settings.preloadAudioData = true; // loading on first play stops the game for a moment
             imp.defaultSampleSettings = settings;
             imp.SaveAndReimport();

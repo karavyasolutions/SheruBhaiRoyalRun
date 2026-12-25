@@ -18,7 +18,7 @@ MonoBehaviour:
   outlined: {fileID: 2100000, guid: 59f4534d53a47b749bbe7e7a00445367, type: 2}
   logo: {fileID: 2100000, guid: e67860dbd06211a41b430f222a9fd084, type: 2}
   round: {fileID: 21300000, guid: d04b4bfbfc505813a804315945bdb5bd, type: 3}
-  roundRing: {fileID: 21300000, guid: c60503fa1c66d97538aaf22dc3cc309c, type: 3}
+  roundRing: {fileID: 0}
   pill: {fileID: 21300000, guid: 621b09b08b2d94db6bdd180be0354766, type: 3}
   circle: {fileID: 21300000, guid: 8efd2507653a898b7be554319c25b8d3, type: 3}
   timerRing: {fileID: 21300000, guid: 03c8b3ad0aa39cf4596031946b75cd85, type: 3}
@@ -62,5 +62,5 @@ MonoBehaviour:
   flag: {fileID: 21300000, guid: a747673754f1235ddaf6e79461050584, type: 3}
   user: {fileID: 21300000, guid: abf976ff486b2c12781f883abd7ddb03, type: 3}
   exit: {fileID: 21300000, guid: 93ebf6c2be6ef04e483c2ef3a95effaf, type: 3}
-  rexEmblem: {fileID: 21300000, guid: 4b8d0439c02d614aca85973c484955c0, type: 3}
+  rexEmblem: {fileID: 0}
   boss: {fileID: 21300000, guid: b4bb755fd8d532f488214ed015d9415b, type: 3}

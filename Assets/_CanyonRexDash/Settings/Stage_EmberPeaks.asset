@@ -16,7 +16,7 @@ MonoBehaviour:
   displayName: Commando Camp
   tagline: Army base at dusk. Grab the gun, clear the road!
   unlockScore: 0
-  thumbnail: {fileID: 21300000, guid: 448310a9b253418cb8b7d2293a1ba6b0, type: 3}
+  thumbnail: {fileID: 0}
   accent: {r: 1, g: 0.44, b: 0.24, a: 1}
   environmentRoot: Env_EmberPeaks
   palettes:

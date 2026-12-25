@@ -16,7 +16,7 @@ MonoBehaviour:
   displayName: Boss Boulevard
   tagline: Casinos, bank vaults and stacks of cash!
   unlockScore: 0
-  thumbnail: {fileID: 21300000, guid: 7697dcfc15af63f6f9084687769d4808, type: 3}
+  thumbnail: {fileID: 0}
   accent: {r: 0.22, g: 0.86, b: 0.52, a: 1}
   environmentRoot: Env_RedCanyon
   palettes:

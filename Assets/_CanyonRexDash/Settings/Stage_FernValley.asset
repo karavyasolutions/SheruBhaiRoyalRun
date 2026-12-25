@@ -16,7 +16,7 @@ MonoBehaviour:
   displayName: Royal Airport
   tagline: Bhai bought the airport. Mind the luggage!
   unlockScore: 0
-  thumbnail: {fileID: 21300000, guid: d138f5b70ba6d31139e378769058ffa9, type: 3}
+  thumbnail: {fileID: 0}
   accent: {r: 1, g: 0.6, b: 0.2, a: 1}
   environmentRoot: Env_FernValley
   palettes:
