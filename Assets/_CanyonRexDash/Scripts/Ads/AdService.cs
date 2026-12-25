@@ -81,6 +81,7 @@ namespace CanyonRexDash
                 ConsentForm.LoadAndShowConsentFormIfRequired(shown => OnMain(() =>
                 {
                     if (shown != null) Debug.LogWarning("[Ads] Consent form: " + shown.Message);
+                    GameAnalytics.ApplyConsent();
                     TryBegin();
                 }));
             }));
@@ -92,7 +93,7 @@ namespace CanyonRexDash
         static void OnMain(Action a) { if (_i) _i._main.Enqueue(a); }
 
         /// <summary>Phone set to a European time zone (EU, EEA, UK, Switzerland), or unknown: never show ads there without an answer.</summary>
-        static bool MayNeedConsent()
+        internal static bool MayNeedConsent()
         {
             string zone = "";
             try
@@ -264,7 +265,11 @@ namespace CanyonRexDash
         public static void ChangeConsent()
         {
 #if UNITY_ANDROID && !UNITY_EDITOR
-            ConsentForm.ShowPrivacyOptionsForm(e => { if (e != null) Debug.LogWarning("[Ads] Privacy options: " + e.Message); });
+            ConsentForm.ShowPrivacyOptionsForm(e => OnMain(() =>
+            {
+                if (e != null) Debug.LogWarning("[Ads] Privacy options: " + e.Message);
+                GameAnalytics.ApplyConsent();
+            }));
 #endif
         }
     }

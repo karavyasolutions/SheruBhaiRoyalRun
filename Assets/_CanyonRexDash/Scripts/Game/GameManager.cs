@@ -159,6 +159,7 @@ namespace CanyonRexDash
             SaveData.TotalGems -= gems;
             SaveData.OpenStage(index);
             SaveData.Save();
+            GameAnalytics.StageBought(stages[index].displayName, StagePrice(index, out _), gems);
             return true;
         }
 
@@ -168,6 +169,7 @@ namespace CanyonRexDash
             SaveData.TotalCoins += StagePresets.VideoCoins;
             SaveData.TotalGems += StagePresets.VideoGems;
             SaveData.Save();
+            GameAnalytics.VideoWatched(StagePresets.VideoCoins, StagePresets.VideoGems);
         }
 
         /// <summary>Switch stage (scenery, palettes, obstacles, music, difficulty). Home / game over only.</summary>

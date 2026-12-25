@@ -12,6 +12,7 @@ dependencies {
     implementation 'com.google.android.gms:play-services-ads:25.6.0' // Packages/com.google.ads.mobile/GoogleMobileAds/Editor/GoogleMobileAdsDependencies.xml:7
     implementation 'com.google.android.ump:user-messaging-platform:4.0.0' // Packages/com.google.ads.mobile/GoogleMobileAds/Editor/GoogleUmpDependencies.xml:7
 // Android Resolver Dependencies End
+    implementation 'com.google.firebase:firebase-analytics:24.0.0' // Google Analytics, used by Scripts/Analytics/GameAnalytics.cs
 **DEPS**}
 
 // Android Resolver Exclusions Start

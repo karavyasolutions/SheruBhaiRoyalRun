@@ -178,9 +178,10 @@ namespace CanyonRexDash.UI
         /// <summary>Second page: what Google Play requires a game with AdMob ads to say.</summary>
         const string PrivacyText =
             "<b>Sheru Bhai Royal Run</b> is made by Karavya Solutions LLP. Last updated: 25 December 2026.\n" +
-            "<b>On your phone.</b> Your player name, scores, coins, diamonds, opened stages and settings are stored only on this device. We do not receive them. Removing the app deletes them.\n" +
+            "<b>On your phone.</b> Your player name, scores, coins, diamonds, opened stages and settings are stored on this device. Removing the app deletes them there.\n" +
             "<b>Ads.</b> The game shows ads from Google AdMob. Google may collect and share your advertising ID and other device IDs, IP address and approximate location, how you use the app and its ads, and diagnostic data, to show and measure ads and prevent fraud. More: policies.google.com/technologies/partner-sites\n" +
-            "<b>Your choices.</b> Where the law asks for it, we ask for your consent before showing ads, and you can change it in Settings. You can also reset or delete the advertising ID in your phone's settings.\n" +
+            "<b>Analytics.</b> The game uses Google Analytics for Firebase to see how it is played: runs, scores, coins and diamonds, stages opened, videos watched, an app instance ID, advertising ID, device type and approximate location. Your player name is not sent.\n" +
+            "<b>Your choices.</b> Where the law asks for it, we ask for your consent before showing ads or using analytics, and you can change it in Settings. You can also reset or delete the advertising ID in your phone's settings.\n" +
             "<b>Children.</b> The game is not directed at children under 13.\n" +
             "<b>Contact.</b> Write to us at the developer contact on our Google Play page.";
 
