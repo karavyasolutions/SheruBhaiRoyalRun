@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7bfeb55f0e454aaea29409d867b3037, type: 3}
+  m_Name: UiSkin
+  m_EditorClassIdentifier: CanyonRexDash::CanyonRexDash.UI.UiSkin
+  font: {fileID: 11400000, guid: 22c38aff08890c045b4b138b7181e7d5, type: 2}
+  modern: {fileID: 11400000, guid: 22c38aff08890c045b4b138b7181e7d5, type: 2}
+  modernSoft: {fileID: 2100000, guid: 7d33c6e4edd79734199837c3910afc4a, type: 2}
+  outlined: {fileID: 2100000, guid: 59f4534d53a47b749bbe7e7a00445367, type: 2}
+  logo: {fileID: 2100000, guid: e67860dbd06211a41b430f222a9fd084, type: 2}
+  round: {fileID: 21300000, guid: d04b4bfbfc505813a804315945bdb5bd, type: 3}
+  roundRing: {fileID: 21300000, guid: c60503fa1c66d97538aaf22dc3cc309c, type: 3}
+  pill: {fileID: 21300000, guid: 621b09b08b2d94db6bdd180be0354766, type: 3}
+  circle: {fileID: 21300000, guid: 8efd2507653a898b7be554319c25b8d3, type: 3}
+  timerRing: {fileID: 21300000, guid: 03c8b3ad0aa39cf4596031946b75cd85, type: 3}
+  hairline: {fileID: 21300000, guid: 9936b1c052a24ea4785182aec0196ece, type: 3}
+  chevron: {fileID: 21300000, guid: f701641b81188d24d87fff78ee0eaeac, type: 3}
+  glow: {fileID: 21300000, guid: 271a7135211da7493a147dec42b36620, type: 3}
+  gradient: {fileID: 21300000, guid: 0f8639c94de24bcb285740c5f6d514ef, type: 3}
+  plaque: {fileID: 21300000, guid: 7ce7abeaeb0bd454bb687a7429b07611, type: 3}
+  frame: {fileID: 21300000, guid: 0754e7cd23d5c504aa3009626d4da41e, type: 3}
+  pinstripe: {fileID: 21300000, guid: ddfa0d239f6012c4c902f8ad87d3d84f, type: 3}
+  plate: {fileID: 21300000, guid: 240736e6c20cfc54b9fa7dabfb9d29fa, type: 3}
+  plateTrim: {fileID: 21300000, guid: 36d236986fcf49947b7b42cf6c6e0958, type: 3}
+  rays: {fileID: 21300000, guid: c1cc998eec8d510468ac8102c2002adc, type: 3}
+  note: {fileID: 21300000, guid: ea0fd36b96e9fb5499aadbd7c35c4bca, type: 3}
+  coinStack: {fileID: 21300000, guid: 5b4ed85a139ce334395aaa1198c4d86e, type: 3}
+  divider: {fileID: 21300000, guid: 4b534d0cfe8fa3c41958cba85fd9cc6e, type: 3}
+  pause: {fileID: 21300000, guid: abe85f84fec932309bbe27802020f47c, type: 3}
+  play: {fileID: 21300000, guid: ca237887a34eb30f9a82d71d7a7cc8a0, type: 3}
+  home: {fileID: 21300000, guid: b6005ffb2b60f8c7280a71371a2b12d1, type: 3}
+  retry: {fileID: 21300000, guid: e905159872c8cd9dda206787ef3d7671, type: 3}
+  gear: {fileID: 21300000, guid: 98a756e800c098f59ac15932ee6026b3, type: 3}
+  trophy: {fileID: 21300000, guid: fb67a92f78e6221f7a68d4e74147c491, type: 3}
+  podium: {fileID: 21300000, guid: e3ae60116410ce1b1b8b405238b8be79, type: 3}
+  music: {fileID: 21300000, guid: 40e6ceb88f6d3aedabb8ddfc65b605ef, type: 3}
+  sound: {fileID: 21300000, guid: fbc27144e0a2bcf2b96566aefe82ac25, type: 3}
+  vibrate: {fileID: 21300000, guid: 9d1a41f684ad6324bbe335d7323082d4, type: 3}
+  lockIcon: {fileID: 21300000, guid: d606e81855f4a9e15a606c4d76e1c6e5, type: 3}
+  gun: {fileID: 21300000, guid: 6409f01632f63064094f113ba42f9fd5, type: 3}
+  magnet: {fileID: 21300000, guid: 4d28a50bd1df1cf4dbcb3ea5950bff80, type: 3}
+  board: {fileID: 21300000, guid: c3d56b25177833544a2908c2029c583a, type: 3}
+  coin: {fileID: 21300000, guid: fdb5a746572c3281fbf3029c107647df, type: 3}
+  gem: {fileID: 21300000, guid: 2bc5690ebae7e4c779078865a53e414f, type: 3}
+  cash: {fileID: 21300000, guid: 3078044060a95e348bb0133342fa44be, type: 3}
+  bag: {fileID: 21300000, guid: 5757f5ac80106dd4f995ce65446a2fe4, type: 3}
+  goldBar: {fileID: 21300000, guid: f97e310888499e4489fcbab4ac529084, type: 3}
+  crown: {fileID: 21300000, guid: cc575e89caeed804bb41d7d1349cf7cd, type: 3}
+  star: {fileID: 21300000, guid: b74febd2a589468a2995ef53f00112c4, type: 3}
+  close: {fileID: 21300000, guid: ca2075921262cc497b077ab4f793f4b2, type: 3}
+  check: {fileID: 21300000, guid: df8e15cd4ae2d85198d2e996d61c3b87, type: 3}
+  bolt: {fileID: 21300000, guid: 34330a2a85884557ba5628f1a81a4b52, type: 3}
+  flag: {fileID: 21300000, guid: a747673754f1235ddaf6e79461050584, type: 3}
+  user: {fileID: 21300000, guid: abf976ff486b2c12781f883abd7ddb03, type: 3}
+  exit: {fileID: 21300000, guid: 93ebf6c2be6ef04e483c2ef3a95effaf, type: 3}
+  rexEmblem: {fileID: 21300000, guid: 4b8d0439c02d614aca85973c484955c0, type: 3}
+  boss: {fileID: 21300000, guid: b4bb755fd8d532f488214ed015d9415b, type: 3}

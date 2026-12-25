@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f53855681cbca4fd9a6ddd0109686dff, type: 3}
+  m_Name: Stage_EmberPeaks
+  m_EditorClassIdentifier: CanyonRexDash::CanyonRexDash.StageDefinition
+  id: 2
+  displayName: Commando Camp
+  tagline: Army base at dusk. Grab the gun, clear the road!
+  unlockScore: 0
+  thumbnail: {fileID: 21300000, guid: 448310a9b253418cb8b7d2293a1ba6b0, type: 3}
+  accent: {r: 1, g: 0.44, b: 0.24, a: 1}
+  environmentRoot: Env_EmberPeaks
+  palettes:
+  - {fileID: 11400000, guid: ab39487c6b47ac88aba4e82616996543, type: 2}
+  - {fileID: 11400000, guid: dbfdcb84c839b3b9a9907718e8cf5a0f, type: 2}
+  trackPrefabs:
+  - {fileID: 1388587612763261401, guid: d6ec64b602fc263f895ef70c77c5f28e, type: 3}
+  - {fileID: 3031225153092182497, guid: 6e575014eaba3c509b8f13799efa6d69, type: 3}
+  - {fileID: 6149531285304706651, guid: d7d72f585569e4d5abc28fbb6eb2dd63, type: 3}
+  - {fileID: 8605759510842589724, guid: 0d9ffcc7b9661c1b7ad26ab8d21c5f5c, type: 3}
+  - {fileID: 7458410475678588358, guid: 9c7fa7e79f7785569a5f25428a64c75c, type: 3}
+  - {fileID: 3895450566741698589, guid: 836a7c4c90e1c468db7097f95f1f9041, type: 3}
+  - {fileID: 2566080412957629988, guid: d9a6e3baa421c4c2faec10d77d50e301, type: 3}
+  - {fileID: 720789766032034531, guid: e0e03f71fb350e2269e58f6b0f6b374a, type: 3}
+  - {fileID: 4292262242060170179, guid: f0228ca08b76bed4e990baf5c7b5ca4a, type: 3}
+  - {fileID: 6615080696466556199, guid: 485681bce05aff70ca4873d154f9caf2, type: 3}
+  - {fileID: 909993469417004646, guid: cbcb2fcb95d0f1e12aed9470810c5a6d, type: 3}
+  - {fileID: 6303001615544286696, guid: 15269b444a9c49049a2257e603d2e999, type: 3}
+  - {fileID: 8934782136248847865, guid: 1663b1664891090448712e62c210892e, type: 3}
+  - {fileID: 930191919323738542, guid: e12809b04b4bcf948bf5408504bb9890, type: 3}
+  - {fileID: 711139450235401008, guid: ca5d9e1f40eecb84999045bc352cbe8e, type: 3}
+  - {fileID: 4621018973804651228, guid: c432d0b6216f57a458cb6d5202bacf39, type: 3}
+  - {fileID: 4720418282774220108, guid: afdc5c447bd10694ab2392378207ea0f, type: 3}
+  - {fileID: 3139736845606747038, guid: d950816695cbebf4491ff432e8ad46c5, type: 3}
+  - {fileID: 6810620707208552879, guid: 5812206c562fc3c4da10bb401a279616, type: 3}
+  - {fileID: 4744807580763836532, guid: ab41a692550fa264ebe1dad91864f110, type: 3}
+  music: {fileID: 8300000, guid: 3ad5d0d0b2379329cb67324baf51e166, type: 3}
+  difficulty:
+    startSpeed: 11.5
+    maxSpeed: 21
+    speedRampDistance: 350
+    difficultyRampDistance: 1400
+    firstObstacleDistance: 32
+    reactionTime: 0.35
+    extraGapEasy: {x: 0.4, y: 1.2}
+    extraGapHard: {x: 0.1, y: 0.6}
+    minTimingSlack: 0.05
+    clearance: 0.05
+    tallCactusFrom: 40
+    hurdleFrom: 60
+    doubleCactusFrom: 120
+    boulderFrom: 160
+    pairFrom: 250
+    gliderFrom: 320
+    gemFrom: 300
+    towerFrom: 120
+    breakableFrom: 70
+    terrainMaxHeight: 4.2
+    terrainMaxSlope: 0.35
+    hillChance: 0.75
+    hillExtraTime: 1.2
+    rollChance: 0.7
+    flatRunway: 18
+    coinArcChance: 0.45
+    coinLineChance: 0.35
+    gemChance: 0.12
+    treasureChance: 0.5
+    powerUpFrom: 110
+    powerUpEvery: {x: 11, y: 20}

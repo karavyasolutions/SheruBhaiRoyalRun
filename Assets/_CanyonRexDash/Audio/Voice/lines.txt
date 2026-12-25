@@ -1,0 +1,32 @@
+Welcome|Sheru Bhai aa gaya!|शेरू भाई आ गया!
+Tap|Paisa hi paisa!|पैसा ही पैसा!
+Tap|Arey, note barsao!|अरे, नोट बरसाओ!
+Tap|Gino mat, bas udaao!|गिनो मत, बस उड़ाओ!
+Tap|Yeh toh sirf chillar hai.|ये तो सिर्फ़ चिल्लर है।
+Tap|Paisa raja hai. Aur raja main hoon.|पैसा राजा है। और राजा मैं हूँ।
+Tap|Daam mat pucho. Pack kar do.|दाम मत पूछो। पैक कर दो।
+Tap|Dukaan nahi, poora bazaar chahiye!|दुकान नहीं, पूरा बाज़ार चाहिए!
+Tap|Sheher mera, kanoon bhi mera.|शहर मेरा, क़ानून भी मेरा।
+Stage1|Yeh airport? Aaj se mera hai.|ये एयरपोर्ट? आज से मेरा है।
+Stage1|Laal kaaleen bichao. Sheru Bhai aa raha hai!|लाल क़ालीन बिछाओ। शेरू भाई आ रहा है!
+Stage2|Casino khareed liya. Ab bank ki baari!|कसीनो ख़रीद लिया। अब बैंक की बारी!
+Stage2|Yeh gali meri hai. Naam hi kaafi hai.|ये गली मेरी है। नाम ही काफ़ी है।
+Stage3|Raat meri, sadak bhi meri.|रात मेरी, सड़क भी मेरी।
+Stage3|Batti jalao. Boss nikla hai!|बत्ती जलाओ। बॉस निकला है!
+Milestone|Rukna mana hai!|रुकना मना है!
+Milestone|Sher kabhi thakta nahi.|शेर कभी थकता नहीं।
+Milestone|Aur tez! Dhanda wait nahi karta.|और तेज़! धंधा वेट नहीं करता।
+Milestone|Peeche dekhna bhi mana hai.|पीछे देखना भी मना है।
+Treasure|Yeh taaj mera hai!|ये ताज मेरा है!
+Treasure|Yeh bhi pack kar do!|ये भी पैक कर दो!
+NearMiss|Bas, itna hi dum tha?|बस, इतना ही दम था?
+NearMiss|Style dekha?|स्टाइल देखा?
+Hit|Arey baap re!|अरे बाप रे!
+Hit|Mera suit kharab kar diya!|मेरा सूट ख़राब कर दिया!
+Hit|Arey! Yeh kaun hai?|अरे! ये कौन है?
+GameOver|Chinta mat karo. Phir se khareed lenge.|चिंता मत करो। फिर से ख़रीद लेंगे।
+GameOver|Haara nahi hoon. Bas suit badal raha hoon.|हारा नहीं हूँ। बस सूट बदल रहा हूँ।
+GameOver|Ek baar aur. Chalo!|एक बार और। चलो!
+Record|Naya record! Ab sheher mera hai.|नया रिकॉर्ड! अब शहर मेरा है।
+Record|Number one? Woh toh main hoon hi.|नंबर वन? वो तो मैं हूँ ही।
+Pause|Boss chai pe gaye hain.|बॉस चाय पे गए हैं।

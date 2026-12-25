@@ -1,0 +1,15 @@
+{
+    "name": "CanyonRexDash.Editor",
+    "rootNamespace": "CanyonRexDash.EditorTools",
+    "references": [
+        "CanyonRexDash",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.TextMeshPro",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "autoReferenced": false
+}

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0377f567a55121644b2bcff5e28a6599, type: 3}
+  m_Name: JumpStyles
+  m_EditorClassIdentifier: CanyonRexDash::CanyonRexDash.JumpStyleSettings
+  rules:
+  - obstacle: 1
+    style: 1
+  - obstacle: 2
+    style: 1
+  - obstacle: 16
+    style: 1
+  - obstacle: 4
+    style: 2
+  - obstacle: 5
+    style: 2
+  - obstacle: 6
+    style: 2
+  lookAhead: 0.75
+  cinematicChance: 0.16
+  cinematicEvery: 14
+  cinematicSpeed: 0.42
+  cinematicSeconds: 0.85

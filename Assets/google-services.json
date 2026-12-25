@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "454227031742",
+    "project_id": "bubbleshooterfroggyfriends",
+    "storage_bucket": "bubbleshooterfroggyfriends.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:454227031742:android:aa6556cbf417a24c7bd0ef",
+        "android_client_info": {
+          "package_name": "com.karavyasolutions.sherubhairoyalrun"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAI5MJtuwFa94JCFzmm-cbMzlrx_Xs55qs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

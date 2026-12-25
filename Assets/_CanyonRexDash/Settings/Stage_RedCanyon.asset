@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f53855681cbca4fd9a6ddd0109686dff, type: 3}
+  m_Name: Stage_RedCanyon
+  m_EditorClassIdentifier: CanyonRexDash::CanyonRexDash.StageDefinition
+  id: 1
+  displayName: Boss Boulevard
+  tagline: Casinos, bank vaults and stacks of cash!
+  unlockScore: 0
+  thumbnail: {fileID: 21300000, guid: 7697dcfc15af63f6f9084687769d4808, type: 3}
+  accent: {r: 0.22, g: 0.86, b: 0.52, a: 1}
+  environmentRoot: Env_RedCanyon
+  palettes:
+  - {fileID: 11400000, guid: 14d266ff446d27c81822a69ca4bf5040, type: 2}
+  - {fileID: 11400000, guid: 8803c74b621c66023befd0273ede3735, type: 2}
+  - {fileID: 11400000, guid: a30b277aba05eaa24b0d8c944919ff9f, type: 2}
+  trackPrefabs:
+  - {fileID: 2951068939717437026, guid: 8146ab663d5bd6bf6acc0859a199b43f, type: 3}
+  - {fileID: 6324909280564512820, guid: 18b167d0e7e5fc4fab7383b9f3cb9a9b, type: 3}
+  - {fileID: 6750751627212883756, guid: d84402a815376f61b9c0be437b73ef9f, type: 3}
+  - {fileID: 4677665797184575159, guid: a008fe00fc89a2d81990f0b50cbfe551, type: 3}
+  - {fileID: 4388371674759114444, guid: d07698eabbb77c0deaf0410fb4106405, type: 3}
+  - {fileID: 5369863503085936479, guid: b4312fb2c8a452305a0d5fdefd46968e, type: 3}
+  - {fileID: 4277903497231010499, guid: c894fabe64c6833d8a41a66fbd672ab5, type: 3}
+  - {fileID: 3116616782943014753, guid: 2d5238922df23af9ca9d8c3f556aef2f, type: 3}
+  - {fileID: 8565196615913793854, guid: b45257972c0302945b1e7a43439bdcb3, type: 3}
+  - {fileID: 6615080696466556199, guid: 485681bce05aff70ca4873d154f9caf2, type: 3}
+  - {fileID: 909993469417004646, guid: cbcb2fcb95d0f1e12aed9470810c5a6d, type: 3}
+  - {fileID: 6303001615544286696, guid: 15269b444a9c49049a2257e603d2e999, type: 3}
+  - {fileID: 8934782136248847865, guid: 1663b1664891090448712e62c210892e, type: 3}
+  - {fileID: 930191919323738542, guid: e12809b04b4bcf948bf5408504bb9890, type: 3}
+  - {fileID: 711139450235401008, guid: ca5d9e1f40eecb84999045bc352cbe8e, type: 3}
+  - {fileID: 4621018973804651228, guid: c432d0b6216f57a458cb6d5202bacf39, type: 3}
+  - {fileID: 4720418282774220108, guid: afdc5c447bd10694ab2392378207ea0f, type: 3}
+  - {fileID: 3139736845606747038, guid: d950816695cbebf4491ff432e8ad46c5, type: 3}
+  music: {fileID: 8300000, guid: 24afbd5e6a9a9f801ae8b1b976ee61e2, type: 3}
+  difficulty:
+    startSpeed: 10
+    maxSpeed: 19
+    speedRampDistance: 400
+    difficultyRampDistance: 2000
+    firstObstacleDistance: 32
+    reactionTime: 0.35
+    extraGapEasy: {x: 0.55, y: 1.6}
+    extraGapHard: {x: 0.12, y: 0.7}
+    minTimingSlack: 0.05
+    clearance: 0.05
+    tallCactusFrom: 100
+    hurdleFrom: 150
+    doubleCactusFrom: 300
+    boulderFrom: 400
+    pairFrom: 550
+    gliderFrom: 800
+    gemFrom: 300
+    towerFrom: 180
+    breakableFrom: -1
+    terrainMaxHeight: 3.5
+    terrainMaxSlope: 0.31
+    hillChance: 0.7
+    hillExtraTime: 1.2
+    rollChance: 0.65
+    flatRunway: 18
+    coinArcChance: 0.45
+    coinLineChance: 0.35
+    gemChance: 0.08
+    treasureChance: 0.5
+    powerUpFrom: 110
+    powerUpEvery: {x: 11, y: 20}

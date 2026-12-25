@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f53855681cbca4fd9a6ddd0109686dff, type: 3}
+  m_Name: Stage_FernValley
+  m_EditorClassIdentifier: CanyonRexDash::CanyonRexDash.StageDefinition
+  id: 0
+  displayName: Royal Airport
+  tagline: Bhai bought the airport. Mind the luggage!
+  unlockScore: 0
+  thumbnail: {fileID: 21300000, guid: d138f5b70ba6d31139e378769058ffa9, type: 3}
+  accent: {r: 1, g: 0.6, b: 0.2, a: 1}
+  environmentRoot: Env_FernValley
+  palettes:
+  - {fileID: 11400000, guid: 60b297afdcc15d1618391501608e3482, type: 2}
+  - {fileID: 11400000, guid: b0bdd130c2c97e57ab8061a28e346fb7, type: 2}
+  trackPrefabs:
+  - {fileID: 1230774685756287576, guid: dafe6bf497ac8411d96fdb462a702752, type: 3}
+  - {fileID: 1700050032925201127, guid: 67ad2b8baef12f1c884e9d012b708309, type: 3}
+  - {fileID: 9171266521103359560, guid: 910f9ef3721a82ed997966f7e7e694cb, type: 3}
+  - {fileID: 7006740444999858344, guid: 4f40fc93fd4733e60ac671e32362ea4c, type: 3}
+  - {fileID: 6811186133811453406, guid: 25a666ba03d26af10864f5a58a3fcf6b, type: 3}
+  - {fileID: 9220504761548274980, guid: ca954b4d6e2a4b323aa42e5ea98113cf, type: 3}
+  - {fileID: 4102710952219109661, guid: 6a62e88fe7850ddb6912aa0dfb14113c, type: 3}
+  - {fileID: 4433844809585201500, guid: 60e25894e81b2f99080f3a892367a321, type: 3}
+  - {fileID: 2002948234337933616, guid: 9e6bad2a757419b40b66f7070b56d645, type: 3}
+  - {fileID: 6615080696466556199, guid: 485681bce05aff70ca4873d154f9caf2, type: 3}
+  - {fileID: 909993469417004646, guid: cbcb2fcb95d0f1e12aed9470810c5a6d, type: 3}
+  - {fileID: 6303001615544286696, guid: 15269b444a9c49049a2257e603d2e999, type: 3}
+  - {fileID: 8934782136248847865, guid: 1663b1664891090448712e62c210892e, type: 3}
+  - {fileID: 930191919323738542, guid: e12809b04b4bcf948bf5408504bb9890, type: 3}
+  - {fileID: 711139450235401008, guid: ca5d9e1f40eecb84999045bc352cbe8e, type: 3}
+  - {fileID: 4621018973804651228, guid: c432d0b6216f57a458cb6d5202bacf39, type: 3}
+  - {fileID: 4720418282774220108, guid: afdc5c447bd10694ab2392378207ea0f, type: 3}
+  - {fileID: 3139736845606747038, guid: d950816695cbebf4491ff432e8ad46c5, type: 3}
+  music: {fileID: 8300000, guid: 400bbced76d1fee23ad371fc60e70bc2, type: 3}
+  difficulty:
+    startSpeed: 9
+    maxSpeed: 17
+    speedRampDistance: 450
+    difficultyRampDistance: 2600
+    firstObstacleDistance: 32
+    reactionTime: 0.35
+    extraGapEasy: {x: 0.7, y: 1.8}
+    extraGapHard: {x: 0.2, y: 0.9}
+    minTimingSlack: 0.05
+    clearance: 0.05
+    tallCactusFrom: 150
+    hurdleFrom: 220
+    doubleCactusFrom: 450
+    boulderFrom: 650
+    pairFrom: 800
+    gliderFrom: 1100
+    gemFrom: 300
+    towerFrom: 240
+    breakableFrom: -1
+    terrainMaxHeight: 2.8
+    terrainMaxSlope: 0.27
+    hillChance: 0.65
+    hillExtraTime: 1.2
+    rollChance: 0.6
+    flatRunway: 18
+    coinArcChance: 0.55
+    coinLineChance: 0.45
+    gemChance: 0.06
+    treasureChance: 0.5
+    powerUpFrom: 110
+    powerUpEvery: {x: 11, y: 20}
