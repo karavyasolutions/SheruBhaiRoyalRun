@@ -9,23 +9,26 @@ namespace CanyonRexDash.EditorTools
 {
     /// <summary>
     /// Android player builds, signed with the upload key described in android/key.properties (never in version control).
-    /// The APK is for trying the game on a phone and shows Google's test ads; the app bundle (.aab) is for the Play
-    /// Store and shows the real ads. Raise the version code (BumpVersion) before every new upload.
+    /// The test APK is for trying the game on a phone and shows Google's test ads; the release app bundle (.aab, for the
+    /// Play Store) and the release APK show the real ads. Raise the version code (BumpVersion) before every new upload.
     ///
     /// Menu: Tools ▸ Sheru Bhai Royal Run
-    /// CLI:  unity build &lt;project&gt; --target Android --execute-method CanyonRexDash.EditorTools.AndroidBuilder.BuildApk --output Builds/Android/CanyonRexDash.apk
+    /// CLI:  unity build &lt;project&gt; --target Android --execute-method CanyonRexDash.EditorTools.AndroidBuilder.BuildApk --output Builds/Test/SheruBhaiRoyalRun-Test.apk
     /// </summary>
     public static class AndroidBuilder
     {
-        const string DefaultApk = "Builds/Android/SheruBhaiRoyalRun.apk";
+        const string GameName = "SheruBhaiRoyalRun";
 
         const string AppId = "com.karavyasolutions.sherubhairoyalrun";
 
         [MenuItem("Tools/Sheru Bhai Royal Run/Build APK for testing (test ads)")]
-        public static void BuildApk() => Build(false);
+        public static void BuildApk() => Build(false, true);
 
         [MenuItem("Tools/Sheru Bhai Royal Run/Build AAB for Play Store (real ads)")]
-        public static void BuildAab() => Build(true);
+        public static void BuildAab() => Build(true, false);
+
+        [MenuItem("Tools/Sheru Bhai Royal Run/Build release APK (real ads)")]
+        public static void BuildReleaseApk() => Build(false, false);
 
         [MenuItem("Tools/Sheru Bhai Royal Run/Raise version code")]
         public static void BumpVersion()
@@ -88,13 +91,13 @@ namespace CanyonRexDash.EditorTools
             AssetDatabase.SaveAssets();
         }
 
-        static void Build(bool appBundle)
+        static void Build(bool appBundle, bool testAds)
         {
             CheckIdentity();
             ConfigureOrientation();
             ConfigureSigning();
 
-            string output = ArgValue("-buildOutput") ?? (appBundle ? Path.ChangeExtension(DefaultApk, ".aab") : DefaultApk);
+            string output = ArgValue("-buildOutput") ?? (testAds ? $"Builds/Test/{GameName}-Test.apk" : $"Builds/Release/{GameName}-v{PlayerSettings.bundleVersion}" + (appBundle ? ".aab" : ".apk"));
             Directory.CreateDirectory(Path.GetDirectoryName(Path.GetFullPath(output)) ?? ".");
             EditorUserBuildSettings.buildAppBundle = appBundle;
 
@@ -108,7 +111,7 @@ namespace CanyonRexDash.EditorTools
                 target = BuildTarget.Android,
                 targetGroup = BuildTargetGroup.Android,
                 options = BuildOptions.None,
-                extraScriptingDefines = appBundle ? null : new[] { "SHERU_TEST_ADS" },
+                extraScriptingDefines = testAds ? new[] { "SHERU_TEST_ADS" } : null,
             });
 
             var s = report.summary;

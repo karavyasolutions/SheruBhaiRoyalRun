@@ -13,6 +13,8 @@ Keep a copy of `android/upload-keystore.jks` and `android/key.properties` somewh
 ## Builds (Unity menu: Tools > Sheru Bhai Royal Run)
 * **Build APK for testing**: signed, shows Google's TEST ads. Use this one on your own phones.
 * **Build AAB for Play Store**: signed, shows the REAL ads. Upload this one.
+* **Build release APK**: signed, shows the REAL ads. For sharing the game outside the Play Store.
+* Files: `Builds/Release/SheruBhaiRoyalRun-v<version>.aab` and `.apk`; test version `Builds/Test/SheruBhaiRoyalRun-Test.apk`.
 * **Raise version code** before every new upload.
 
 This is a Unity game, so the Flutter commands (`flutter build appbundle`) do not apply; the menu items do the same job.
